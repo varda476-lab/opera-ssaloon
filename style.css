@@ -201,6 +201,11 @@ ul{list-style:none}
 /* ── Hero Stats ── */
 .hero-stats{display:flex;align-items:center;justify-content:center;gap:48px;flex-wrap:wrap}
 .stat-item{text-align:center}
+.stat-value {
+  display: inline-flex;
+  align-items: baseline;
+  justify-content: center;
+}
 .stat-num{font-family:var(--f-head);font-size:2.8rem;font-weight:700;background:var(--wine-grad-h);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1}
 .stat-plus{font-family:var(--f-head);font-size:1.6rem;background:var(--wine-grad-h);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
 .stat-lbl{display:block;font-size:.76rem;color:var(--t3);margin-top:8px;letter-spacing:1.5px;text-transform:uppercase}
@@ -609,16 +614,37 @@ section::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;bac
     left: 16px !important;
   }
 
-  /* Hide desktop menu elements and hamburger menu on mobile */
-  .nav-cta, .nav-toggle, .mobile-menu {
+  /* Hide desktop menu links but keep toggle button on mobile */
+  .nav-cta, .nav-links {
     display: none !important;
+  }
+  .nav-toggle {
+    display: flex !important;
   }
   
   .navbar {
     padding: 15px 0 !important;
   }
   .nav-container {
-    justify-content: center !important; /* Center the logo on mobile header */
+    justify-content: space-between !important; /* Space between logo and toggle */
+  }
+
+  .mobile-menu-close {
+    position: absolute;
+    top: 24px;
+    right: 28px;
+    font-size: 2.8rem;
+    color: var(--wine-neon);
+    background: none;
+    border: none;
+    cursor: pointer;
+    z-index: 1003;
+    line-height: 1;
+    transition: color 0.3s;
+  }
+  .mobile-menu-close:hover {
+    color: #fff;
+    filter: drop-shadow(0 0 8px var(--wine-neon));
   }
 
   /* Mobile Bottom App Navigation Bar */
