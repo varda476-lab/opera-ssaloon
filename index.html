@@ -204,8 +204,15 @@
                 <h2 class="sec-title anim-up" style="--d:.1s">Crafted for <em>Perfection</em></h2>
                 <p class="sec-sub anim-up" style="--d:.2s">From precision cuts to complete makeovers, discover our range of premium grooming and beauty services</p>
             </div>
+            <div class="svc-tabs anim-up" style="--d:.25s" id="svcTabs">
+                <button class="svc-tab active" data-cat="all">All</button>
+                <button class="svc-tab" data-cat="hair">Hair</button>
+                <button class="svc-tab" data-cat="beard">Grooming</button>
+                <button class="svc-tab" data-cat="skin">Skin & Spa</button>
+                <button class="svc-tab" data-cat="makeup">Makeup</button>
+            </div>
             <div class="svc-grid">
-                <div class="svc-card anim-up" style="--d:.1s">
+                <div class="svc-card anim-up" data-category="hair" style="--d:.1s">
                     <div class="svc-img"><img src="images/haircut.png" alt="Premium Haircut"><div class="svc-hover"><a href="#booking" class="svc-book">Book Now</a></div></div>
                     <div class="svc-body">
                         <div class="svc-icon"><i data-lucide="scissors"></i></div>
@@ -214,7 +221,7 @@
                         <span class="svc-price">From ₹499</span>
                     </div>
                 </div>
-                <div class="svc-card anim-up" style="--d:.18s">
+                <div class="svc-card anim-up" data-category="beard" style="--d:.18s">
                     <div class="svc-img"><img src="images/beard.png" alt="Beard Grooming"><div class="svc-hover"><a href="#booking" class="svc-book">Book Now</a></div></div>
                     <div class="svc-body">
                         <div class="svc-icon"><i data-lucide="brush"></i></div>
@@ -223,7 +230,7 @@
                         <span class="svc-price">From ₹299</span>
                     </div>
                 </div>
-                <div class="svc-card anim-up" style="--d:.26s">
+                <div class="svc-card anim-up" data-category="skin" style="--d:.26s">
                     <div class="svc-img"><img src="images/facial.png" alt="Facial & Skin Care"><div class="svc-hover"><a href="#booking" class="svc-book">Book Now</a></div></div>
                     <div class="svc-body">
                         <div class="svc-icon"><i data-lucide="sparkles"></i></div>
@@ -232,7 +239,7 @@
                         <span class="svc-price">From ₹799</span>
                     </div>
                 </div>
-                <div class="svc-card anim-up" style="--d:.34s">
+                <div class="svc-card anim-up" data-category="hair" style="--d:.34s">
                     <div class="svc-img"><img src="images/coloring.png" alt="Hair Coloring"><div class="svc-hover"><a href="#booking" class="svc-book">Book Now</a></div></div>
                     <div class="svc-body">
                         <div class="svc-icon"><i data-lucide="palette"></i></div>
@@ -241,7 +248,7 @@
                         <span class="svc-price">From ₹1,499</span>
                     </div>
                 </div>
-                <div class="svc-card anim-up" style="--d:.42s">
+                <div class="svc-card anim-up" data-category="skin" style="--d:.42s">
                     <div class="svc-img"><img src="images/hero.png" alt="Hair Spa"><div class="svc-hover"><a href="#booking" class="svc-book">Book Now</a></div></div>
                     <div class="svc-body">
                         <div class="svc-icon"><i data-lucide="droplets"></i></div>
@@ -250,7 +257,7 @@
                         <span class="svc-price">From ₹1,999</span>
                     </div>
                 </div>
-                <div class="svc-card anim-up" style="--d:.5s">
+                <div class="svc-card anim-up" data-category="makeup" style="--d:.5s">
                     <div class="svc-img"><img src="images/team.png" alt="Bridal Makeup"><div class="svc-hover"><a href="#booking" class="svc-book">Book Now</a></div></div>
                     <div class="svc-body">
                         <div class="svc-icon"><i data-lucide="crown"></i></div>
@@ -427,7 +434,9 @@
                         <div class="bh"><i data-lucide="map-pin"></i><div><h4>Visit Us</h4><p>Road No. 36, Jubilee Hills,<br>Hyderabad, Telangana 500033</p></div></div>
                     </div>
                 </div>
-                <div class="book-form-wrap anim-right" style="--d:.3s">
+                <div class="book-form-wrap anim-right" style="--d:.3s" id="bookFormWrap">
+                    <div class="drawer-handle"></div>
+                    <button type="button" class="drawer-close" id="closeBookDrawer" aria-label="Close booking drawer">&times;</button>
                     <form class="book-form" id="bookingForm">
                         <h3>Book Appointment</h3>
                         <div class="f-row">
@@ -454,6 +463,7 @@
                 </div>
             </div>
         </div>
+        <div class="drawer-backdrop" id="drawerBackdrop"></div>
     </section>
 
     <!-- Contact Section -->

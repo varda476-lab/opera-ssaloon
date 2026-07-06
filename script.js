@@ -336,6 +336,102 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
+    // ── Service Tabs Filtering ──
+    const svcTabs = document.querySelectorAll('.svc-tab');
+    const svcCards = document.querySelectorAll('.svc-card');
+    
+    svcTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+            svcTabs.forEach(t => t.classList.remove('active'));
+            tab.classList.add('active');
+            const category = tab.dataset.cat;
+            
+            svcCards.forEach((card, index) => {
+                const cardCat = card.dataset.category;
+                if (category === 'all' || cardCat === category) {
+                    card.classList.remove('hidden');
+                    card.style.opacity = '0';
+                    card.style.transform = 'translateY(15px) scale(0.97)';
+                    setTimeout(() => {
+                        card.style.transition = 'all 0.4s var(--ease)';
+                        card.style.opacity = '1';
+                        card.style.transform = 'translateY(0) scale(1)';
+                    }, index * 45);
+                } else {
+                    card.style.opacity = '0';
+                    card.style.transform = 'scale(0.95)';
+                    setTimeout(() => card.classList.add('hidden'), 250);
+                }
+            });
+        });
+    });
+
+    // ── Booking Drawer Controller (Mobile Only) ──
+    const bookFormWrap = document.getElementById('bookFormWrap');
+    const drawerBackdrop = document.getElementById('drawerBackdrop');
+    const closeBookDrawer = document.getElementById('closeBookDrawer');
+    
+    function openBookingDrawer(e) {
+        if (window.innerWidth <= 768) {
+            e.preventDefault();
+            bookFormWrap.classList.add('open');
+            drawerBackdrop.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+    }
+    
+    function closeBookingDrawerFunc() {
+        bookFormWrap.classList.remove('open');
+        drawerBackdrop.classList.remove('active');
+        document.body.style.overflow = '';
+    }
+    
+    // Attach listener to all booking links (including nav bar CTA and bottom nav)
+    document.querySelectorAll('a[href="#booking"], .svc-book').forEach(btn => {
+        btn.addEventListener('click', openBookingDrawer);
+    });
+    
+    if (closeBookDrawer) {
+        closeBookDrawer.addEventListener('click', closeBookingDrawerFunc);
+    }
+    if (drawerBackdrop) {
+        drawerBackdrop.addEventListener('click', closeBookingDrawerFunc);
+    }
+
+    // Adjust booking submit listener to close drawer
+    const bookingFormEl = document.getElementById('bookingForm');
+    if (bookingFormEl) {
+        // We extend the existing form submit listener
+        bookingFormEl.addEventListener('submit', () => {
+            if (window.innerWidth <= 768) {
+                setTimeout(closeBookingDrawerFunc, 2000);
+            }
+        });
+    }
+
+    // ── Collapsible Accordion Price Cards (Mobile Only) ──
+    const priceCards = document.querySelectorAll('.price-card');
+    
+    priceCards.forEach(card => {
+        const head = card.querySelector('.pc-head');
+        if (head) {
+            head.addEventListener('click', () => {
+                if (window.innerWidth <= 768) {
+                    const isOpen = card.classList.contains('open');
+                    
+                    priceCards.forEach(c => c.classList.remove('open'));
+                    
+                    if (!isOpen) {
+                        card.classList.add('open');
+                        setTimeout(() => {
+                            card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                        }, 250);
+                    }
+                }
+            });
+        }
+    });
+
     // ── Inject spinner style ──
     const ss = document.createElement('style');
     ss.textContent = `.spinner{display:inline-block;width:16px;height:16px;border:2px solid rgba(255,255,255,.3);border-top-color:#fff;border-radius:50%;animation:spin .6s linear infinite;margin-left:8px;vertical-align:middle}@keyframes spin{to{transform:rotate(360deg)}}`;
