@@ -137,9 +137,25 @@ ul{list-style:none}
 @media(max-width:1024px){.nav-links,.nav-cta{display:none}.nav-toggle{display:flex}}
 
 /* ━━━ MOBILE MENU ━━━ */
-.mobile-menu{position:fixed;inset:0;z-index:1001;background:rgba(8,4,6,.97);backdrop-filter:blur(40px);display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:all .5s var(--ease)}
+.mobile-menu {
+  position: fixed;
+  inset: 0;
+  z-index: 1001;
+  background: rgba(8, 4, 6, 0.98);
+  backdrop-filter: blur(40px);
+  -webkit-backdrop-filter: blur(40px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  overflow-y: auto;
+  padding: 88px 24px 80px 24px;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.5s var(--ease);
+}
 .mobile-menu.active{opacity:1;visibility:visible}
-.mobile-menu-content{text-align:center}
+.mobile-menu-content{text-align:center;width:100%;max-width:400px;margin:auto 0}
 .mobile-nav-links{display:flex;flex-direction:column;gap:26px;margin-bottom:40px}
 .mobile-nav-link{font-family:var(--f-head);font-size:2rem;font-weight:500;color:var(--t2);transition:all .4s var(--ease);transform:translateY(30px);opacity:0}
 .mobile-menu.active .mobile-nav-link{transform:translateY(0);opacity:1}
@@ -630,9 +646,9 @@ section::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;bac
   }
 
   .mobile-menu-close {
-    position: absolute;
-    top: 24px;
-    right: 28px;
+    position: fixed !important;
+    top: 20px;
+    right: 20px;
     font-size: 2.8rem;
     color: var(--wine-neon);
     background: none;
