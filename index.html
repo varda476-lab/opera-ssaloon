@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Opera's Saloon - Hyderabad's Premier Luxury Salon & Grooming Studio. Experience world-class hair styling, beard grooming, facials, and spa treatments.">
+    <meta name="keywords" content="Opera Saloon, Hyderabad salon, luxury salon, hair styling, beard grooming, spa, facial, hair coloring, premium grooming">
+    <meta name="author" content="Opera's Saloon">
+    <title>Opera's Saloon | Premium Luxury Salon & Grooming Studio - Hyderabad</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-ring"></div>
+            <div class="preloader-logo">Opera's</div>
+            <div class="preloader-sub">SALOON</div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursor-follower"></div>
+
+    <!-- Futuristic Scan Line (full page) -->
+    <div class="scan-line" aria-hidden="true"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo" id="navLogo">
+                <span class="logo-icon">◆</span>
+                <div class="logo-group">
+                    <span class="logo-text">Opera's</span>
+                    <span class="logo-sub">SALOON</span>
+                </div>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+                <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+                <li><a href="#services" class="nav-link" data-section="services">Services</a></li>
+                <li><a href="#gallery" class="nav-link" data-section="gallery">Gallery</a></li>
+                <li><a href="#team" class="nav-link" data-section="team">Team</a></li>
+                <li><a href="#pricing" class="nav-link" data-section="pricing">Pricing</a></li>
+                <li><a href="#testimonials" class="nav-link" data-section="testimonials">Reviews</a></li>
+                <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+            </ul>
+            <a href="#booking" class="nav-cta" id="navCta">
+                <span>Book Now</span>
+                <span class="cta-pulse"></span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-content">
+            <ul class="mobile-nav-links">
+                <li><a href="#home" class="mobile-nav-link">Home</a></li>
+                <li><a href="#about" class="mobile-nav-link">About</a></li>
+                <li><a href="#services" class="mobile-nav-link">Services</a></li>
+                <li><a href="#gallery" class="mobile-nav-link">Gallery</a></li>
+                <li><a href="#team" class="mobile-nav-link">Team</a></li>
+                <li><a href="#pricing" class="mobile-nav-link">Pricing</a></li>
+                <li><a href="#testimonials" class="mobile-nav-link">Reviews</a></li>
+                <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+            </ul>
+            <a href="#booking" class="mobile-cta">Book Appointment</a>
+            <div class="mobile-menu-footer">
+                <p>Opera's Saloon, Hyderabad</p>
+                <p>+91 98765 43210</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <img src="images/hero.png" alt="Opera's Saloon luxury interior" class="hero-bg-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-grid-pattern" aria-hidden="true"></div>
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="hero-content">
+            <div class="hero-badge anim-up">
+                <span class="badge-dot"></span>
+                <span>Hyderabad's Premier Grooming Destination</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="hero-line anim-up" style="--d:.15s">Where Style</span>
+                <span class="hero-line anim-up" style="--d:.3s">Meets <em>Elegance</em></span>
+            </h1>
+            <p class="hero-desc anim-up" style="--d:.45s">
+                Experience the art of grooming at Opera's Saloon — Hyderabad's most exclusive luxury salon.
+                From precision haircuts to rejuvenating spa treatments, we craft your perfect look.
+            </p>
+            <div class="hero-actions anim-up" style="--d:.6s">
+                <a href="#booking" class="btn btn-primary">
+                    <span>Book Appointment</span>
+                    <i data-lucide="arrow-right"></i>
+                </a>
+                <a href="#services" class="btn btn-glass">
+                    <span>Explore Services</span>
+                </a>
+            </div>
+            <div class="hero-stats anim-up" style="--d:.75s">
+                <div class="stat-item">
+                    <span class="stat-num" data-count="12">0</span>
+                    <span class="stat-lbl">Years Experience</span>
+                </div>
+                <div class="stat-sep"></div>
+                <div class="stat-item">
+                    <span class="stat-num" data-count="15000">0</span><span class="stat-plus">+</span>
+                    <span class="stat-lbl">Happy Clients</span>
+                </div>
+                <div class="stat-sep"></div>
+                <div class="stat-item">
+                    <span class="stat-num" data-count="25">0</span><span class="stat-plus">+</span>
+                    <span class="stat-lbl">Expert Stylists</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <a href="#about" class="scroll-cue" aria-label="Scroll down">
+                <span class="scroll-txt">Scroll</span>
+                <span class="scroll-bar"><span class="scroll-dot"></span></span>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-img-col anim-left">
+                    <div class="about-img-wrap">
+                        <img src="images/hero.png" alt="Opera's Saloon interior" class="about-img">
+                        <div class="about-badge">
+                            <span class="ab-num">12+</span>
+                            <span class="ab-txt">Years of<br>Excellence</span>
+                        </div>
+                        <div class="img-border-glow"></div>
+                    </div>
+                </div>
+                <div class="about-txt-col">
+                    <div class="sec-label anim-up">
+                        <span class="label-line"></span>
+                        <span class="label-txt">About Us</span>
+                    </div>
+                    <h2 class="sec-title anim-up" style="--d:.1s">The Art of Premium<br><em>Grooming & Style</em></h2>
+                    <p class="body-text anim-up" style="--d:.2s">
+                        Founded in the heart of Hyderabad, Opera's Saloon has established itself as the city's most distinguished grooming destination.
+                        Our philosophy blends timeless barbering traditions with cutting-edge techniques.
+                    </p>
+                    <p class="body-text anim-up" style="--d:.3s">
+                        Every visit to Opera's is a journey through sophistication — from our hand-selected premium products to our
+                        meticulously trained master stylists. We don't just groom; we transform.
+                    </p>
+                    <div class="feature-list anim-up" style="--d:.4s">
+                        <div class="feat">
+                            <div class="feat-icon"><i data-lucide="award"></i></div>
+                            <div class="feat-body">
+                                <h4>Award-Winning Team</h4>
+                                <p>Certified & trained by international experts</p>
+                            </div>
+                        </div>
+                        <div class="feat">
+                            <div class="feat-icon"><i data-lucide="gem"></i></div>
+                            <div class="feat-body">
+                                <h4>Premium Products</h4>
+                                <p>L'Oréal, Schwarzkopf & Wella exclusively</p>
+                            </div>
+                        </div>
+                        <div class="feat">
+                            <div class="feat-icon"><i data-lucide="heart"></i></div>
+                            <div class="feat-body">
+                                <h4>Personalized Care</h4>
+                                <p>Custom consultation & treatment plans</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="sec-header">
+                <div class="sec-label anim-up"><span class="label-line"></span><span class="label-txt">Our Services</span></div>
+                <h2 class="sec-title anim-up" style="--d:.1s">Crafted for <em>Perfection</em></h2>
+                <p class="sec-sub anim-up" style="--d:.2s">From precision cuts to complete makeovers, discover our range of premium grooming and beauty services</p>
+            </div>
+            <div class="svc-grid">
+                <div class="svc-card anim-up" style="--d:.1s">
+                    <div class="svc-img"><img src="images/haircut.png" alt="Premium Haircut"><div class="svc-hover"><a href="#booking" class="svc-book">Book Now</a></div></div>
+                    <div class="svc-body">
+                        <div class="svc-icon"><i data-lucide="scissors"></i></div>
+                        <h3>Hair Styling & Cuts</h3>
+                        <p>Precision haircuts, trending styles, layering, and creative cuts by our master stylists.</p>
+                        <span class="svc-price">From ₹499</span>
+                    </div>
+                </div>
+                <div class="svc-card anim-up" style="--d:.18s">
+                    <div class="svc-img"><img src="images/beard.png" alt="Beard Grooming"><div class="svc-hover"><a href="#booking" class="svc-book">Book Now</a></div></div>
+                    <div class="svc-body">
+                        <div class="svc-icon"><i data-lucide="brush"></i></div>
+                        <h3>Beard Grooming</h3>
+                        <p>Expert shaping, royal shaves with hot towels, beard coloring and precision trimming.</p>
+                        <span class="svc-price">From ₹299</span>
+                    </div>
+                </div>
+                <div class="svc-card anim-up" style="--d:.26s">
+                    <div class="svc-img"><img src="images/facial.png" alt="Facial & Skin Care"><div class="svc-hover"><a href="#booking" class="svc-book">Book Now</a></div></div>
+                    <div class="svc-body">
+                        <div class="svc-icon"><i data-lucide="sparkles"></i></div>
+                        <h3>Facial & Skin Care</h3>
+                        <p>Luxurious facials, deep cleansing, de-tan treatments, anti-aging therapy & rejuvenation.</p>
+                        <span class="svc-price">From ₹799</span>
+                    </div>
+                </div>
+                <div class="svc-card anim-up" style="--d:.34s">
+                    <div class="svc-img"><img src="images/coloring.png" alt="Hair Coloring"><div class="svc-hover"><a href="#booking" class="svc-book">Book Now</a></div></div>
+                    <div class="svc-body">
+                        <div class="svc-icon"><i data-lucide="palette"></i></div>
+                        <h3>Hair Coloring</h3>
+                        <p>Global coloring, highlights, balayage, ombre, fashion colors and gray coverage.</p>
+                        <span class="svc-price">From ₹1,499</span>
+                    </div>
+                </div>
+                <div class="svc-card anim-up" style="--d:.42s">
+                    <div class="svc-img"><img src="images/hero.png" alt="Hair Spa"><div class="svc-hover"><a href="#booking" class="svc-book">Book Now</a></div></div>
+                    <div class="svc-body">
+                        <div class="svc-icon"><i data-lucide="droplets"></i></div>
+                        <h3>Hair Spa & Treatments</h3>
+                        <p>Keratin treatment, smoothening, protein therapy, dandruff treatment & deep conditioning.</p>
+                        <span class="svc-price">From ₹1,999</span>
+                    </div>
+                </div>
+                <div class="svc-card anim-up" style="--d:.5s">
+                    <div class="svc-img"><img src="images/team.png" alt="Bridal Makeup"><div class="svc-hover"><a href="#booking" class="svc-book">Book Now</a></div></div>
+                    <div class="svc-body">
+                        <div class="svc-icon"><i data-lucide="crown"></i></div>
+                        <h3>Bridal & Party Makeup</h3>
+                        <p>HD & Airbrush bridal makeup, engagement looks, party styling & complete makeovers.</p>
+                        <span class="svc-price">From ₹4,999</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee-wrap">
+        <div class="marquee-track">
+            <div class="marquee-slide">
+                <span>✦ Premium Grooming</span><span>✦ Luxury Experience</span><span>✦ Master Stylists</span>
+                <span>✦ International Products</span><span>✦ Hair Artistry</span><span>✦ Beard Mastery</span><span>✦ Skin Perfection</span>
+                <span>✦ Premium Grooming</span><span>✦ Luxury Experience</span><span>✦ Master Stylists</span>
+                <span>✦ International Products</span><span>✦ Hair Artistry</span><span>✦ Beard Mastery</span><span>✦ Skin Perfection</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="sec-header">
+                <div class="sec-label anim-up"><span class="label-line"></span><span class="label-txt">Our Gallery</span></div>
+                <h2 class="sec-title anim-up" style="--d:.1s">Artistry in Every <em>Detail</em></h2>
+                <p class="sec-sub anim-up" style="--d:.2s">Browse through our portfolio of transformations and stunning looks</p>
+            </div>
+            <div class="gal-filter anim-up" style="--d:.3s">
+                <button class="fil-btn active" data-filter="all">All</button>
+                <button class="fil-btn" data-filter="haircuts">Haircuts</button>
+                <button class="fil-btn" data-filter="beard">Beard</button>
+                <button class="fil-btn" data-filter="coloring">Coloring</button>
+                <button class="fil-btn" data-filter="spa">Spa & Facial</button>
+            </div>
+            <div class="gal-grid">
+                <div class="gal-item anim-up" data-category="haircuts" style="--d:.1s">
+                    <img src="images/haircut.png" alt="Precision haircut"><div class="gal-over"><span class="gal-tag">Haircut</span><h4>Classic Fade Cut</h4></div>
+                </div>
+                <div class="gal-item anim-up" data-category="beard" style="--d:.15s">
+                    <img src="images/beard.png" alt="Beard grooming"><div class="gal-over"><span class="gal-tag">Beard</span><h4>Royal Beard Styling</h4></div>
+                </div>
+                <div class="gal-item anim-up" data-category="coloring" style="--d:.2s">
+                    <img src="images/coloring.png" alt="Hair coloring"><div class="gal-over"><span class="gal-tag">Coloring</span><h4>Balayage Highlights</h4></div>
+                </div>
+                <div class="gal-item anim-up" data-category="spa" style="--d:.25s">
+                    <img src="images/facial.png" alt="Facial treatment"><div class="gal-over"><span class="gal-tag">Facial</span><h4>Deep Cleansing Facial</h4></div>
+                </div>
+                <div class="gal-item anim-up" data-category="haircuts" style="--d:.3s">
+                    <img src="images/hero.png" alt="Premium styling"><div class="gal-over"><span class="gal-tag">Styling</span><h4>Premium Hair Styling</h4></div>
+                </div>
+                <div class="gal-item anim-up" data-category="beard" style="--d:.35s">
+                    <img src="images/team.png" alt="Master stylists"><div class="gal-over"><span class="gal-tag">Team</span><h4>Our Master Stylists</h4></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team" id="team">
+        <div class="container">
+            <div class="sec-header">
+                <div class="sec-label anim-up"><span class="label-line"></span><span class="label-txt">Our Team</span></div>
+                <h2 class="sec-title anim-up" style="--d:.1s">Meet Our <em>Masters</em></h2>
+                <p class="sec-sub anim-up" style="--d:.2s">Internationally trained stylists bringing passion, precision, and artistry to every appointment</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-card anim-up" style="--d:.1s">
+                    <div class="tc-img"><img src="images/haircut.png" alt="Rahul Sharma"><div class="tc-social"><a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a><a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a></div></div>
+                    <div class="tc-info"><h3>Rahul Sharma</h3><span class="tc-role">Master Stylist & Founder</span><p>15+ years. Trained in London & Milan. Creative cuts & coloring specialist.</p></div>
+                </div>
+                <div class="team-card anim-up" style="--d:.2s">
+                    <div class="tc-img"><img src="images/beard.png" alt="Priya Reddy"><div class="tc-social"><a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a><a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a></div></div>
+                    <div class="tc-info"><h3>Priya Reddy</h3><span class="tc-role">Color Specialist</span><p>12+ years. L'Oréal Professionnel certified. Balayage & fashion colors expert.</p></div>
+                </div>
+                <div class="team-card anim-up" style="--d:.3s">
+                    <div class="tc-img"><img src="images/facial.png" alt="Mohammed Hussain"><div class="tc-social"><a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a><a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a></div></div>
+                    <div class="tc-info"><h3>Mohammed Hussain</h3><span class="tc-role">Beard & Grooming Expert</span><p>10+ years. Master in traditional & modern beard styling techniques.</p></div>
+                </div>
+                <div class="team-card anim-up" style="--d:.4s">
+                    <div class="tc-img"><img src="images/coloring.png" alt="Sneha Nair"><div class="tc-social"><a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a><a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a></div></div>
+                    <div class="tc-info"><h3>Sneha Nair</h3><span class="tc-role">Skin Care & Bridal Expert</span><p>8+ years. Certified aesthetician. Bridal makeup & skin rejuvenation.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="sec-header">
+                <div class="sec-label anim-up"><span class="label-line"></span><span class="label-txt">Pricing</span></div>
+                <h2 class="sec-title anim-up" style="--d:.1s">Service <em>Menu</em></h2>
+                <p class="sec-sub anim-up" style="--d:.2s">Transparent pricing. Combo packages available for best value.</p>
+            </div>
+            <div class="price-grid">
+                <div class="price-card anim-up" style="--d:.1s">
+                    <div class="pc-head"><i data-lucide="scissors"></i><h3>Hair Services</h3></div>
+                    <ul class="pc-list">
+                        <li><span>Men's Haircut</span><span class="pc-amt">₹499</span></li>
+                        <li><span>Women's Haircut</span><span class="pc-amt">₹799</span></li>
+                        <li><span>Kids' Haircut</span><span class="pc-amt">₹299</span></li>
+                        <li><span>Hair Wash & Blow Dry</span><span class="pc-amt">₹399</span></li>
+                        <li><span>Straightening / Ironing</span><span class="pc-amt">₹599</span></li>
+                        <li><span>Hair Extensions</span><span class="pc-amt">₹3,999+</span></li>
+                    </ul>
+                </div>
+                <div class="price-card featured anim-up" style="--d:.2s">
+                    <div class="pc-badge">Most Popular</div>
+                    <div class="pc-head"><i data-lucide="crown"></i><h3>Grooming Packages</h3></div>
+                    <ul class="pc-list">
+                        <li><span>Royal Groom Package</span><span class="pc-amt">₹1,499</span></li>
+                        <li><span>Complete Makeover</span><span class="pc-amt">₹2,999</span></li>
+                        <li><span>Groom's Pre-Wedding</span><span class="pc-amt">₹4,999</span></li>
+                        <li><span>Executive Express</span><span class="pc-amt">₹999</span></li>
+                        <li><span>Weekend Refresh</span><span class="pc-amt">₹1,799</span></li>
+                        <li><span>VIP Premium Package</span><span class="pc-amt">₹5,999</span></li>
+                    </ul>
+                </div>
+                <div class="price-card anim-up" style="--d:.3s">
+                    <div class="pc-head"><i data-lucide="sparkles"></i><h3>Skin & Spa</h3></div>
+                    <ul class="pc-list">
+                        <li><span>Classic Facial</span><span class="pc-amt">₹799</span></li>
+                        <li><span>Gold Facial</span><span class="pc-amt">₹1,499</span></li>
+                        <li><span>De-Tan Treatment</span><span class="pc-amt">₹599</span></li>
+                        <li><span>Anti-Aging Facial</span><span class="pc-amt">₹2,499</span></li>
+                        <li><span>Body Massage</span><span class="pc-amt">₹1,999</span></li>
+                        <li><span>Hair Spa</span><span class="pc-amt">₹1,299</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="sec-header">
+                <div class="sec-label anim-up"><span class="label-line"></span><span class="label-txt">Testimonials</span></div>
+                <h2 class="sec-title anim-up" style="--d:.1s">What Our Clients <em>Say</em></h2>
+            </div>
+            <div class="testi-slider anim-up" style="--d:.3s">
+                <div class="testi-track" id="testiTrack">
+                    <div class="testi-card"><div class="tc-stars">★★★★★</div><p>"Absolutely the best salon in Hyderabad! Rahul and his team transformed my look completely. The ambiance is luxurious and the service is top-notch."</p><div class="tc-author"><div class="tc-avatar">AK</div><div><h4>Arun Kumar</h4><span>Regular Client</span></div></div></div>
+                    <div class="testi-card"><div class="tc-stars">★★★★★</div><p>"My bridal makeup was flawless! Sneha understood exactly what I wanted. Everyone at my wedding kept asking who did my makeup. Highly recommend!"</p><div class="tc-author"><div class="tc-avatar">DP</div><div><h4>Divya Prasad</h4><span>Bridal Client</span></div></div></div>
+                    <div class="testi-card"><div class="tc-stars">★★★★★</div><p>"The beard grooming here is an experience in itself. Mohammed is a true artist with the razor. The hot towel shave is pure luxury. Worth every rupee!"</p><div class="tc-author"><div class="tc-avatar">VS</div><div><h4>Vikram Singh</h4><span>Regular Client</span></div></div></div>
+                    <div class="testi-card"><div class="tc-stars">★★★★★</div><p>"I tried the balayage coloring and the results exceeded my expectations. Priya is incredibly talented. The color is gorgeous. My go-to salon now!"</p><div class="tc-author"><div class="tc-avatar">MR</div><div><h4>Meera Rao</h4><span>Coloring Client</span></div></div></div>
+                    <div class="testi-card"><div class="tc-stars">★★★★★</div><p>"The spa services are world-class. Deep tissue massage and gold facial left me rejuvenated. Attention to detail and hygiene standards are impeccable."</p><div class="tc-author"><div class="tc-avatar">SK</div><div><h4>Suresh Krishnan</h4><span>Spa Client</span></div></div></div>
+                </div>
+                <div class="testi-nav">
+                    <button class="tn-btn" id="prevT" aria-label="Previous"><i data-lucide="chevron-left"></i></button>
+                    <div class="tn-dots" id="testiDots"></div>
+                    <button class="tn-btn" id="nextT" aria-label="Next"><i data-lucide="chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking" id="booking">
+        <div class="container">
+            <div class="book-grid">
+                <div class="book-info">
+                    <div class="sec-label anim-up"><span class="label-line"></span><span class="label-txt">Book Now</span></div>
+                    <h2 class="sec-title anim-up" style="--d:.1s">Ready for Your<br><em>Transformation?</em></h2>
+                    <p class="body-text anim-up" style="--d:.2s">Book your appointment today and experience the Opera's difference. Walk-ins welcome, but appointments guarantee zero wait.</p>
+                    <div class="book-highlights anim-up" style="--d:.3s">
+                        <div class="bh"><i data-lucide="clock"></i><div><h4>Working Hours</h4><p>Mon - Sun: 10:00 AM - 9:00 PM</p></div></div>
+                        <div class="bh"><i data-lucide="phone"></i><div><h4>Call Us</h4><p>+91 98765 43210</p></div></div>
+                        <div class="bh"><i data-lucide="map-pin"></i><div><h4>Visit Us</h4><p>Road No. 36, Jubilee Hills,<br>Hyderabad, Telangana 500033</p></div></div>
+                    </div>
+                </div>
+                <div class="book-form-wrap anim-right" style="--d:.3s">
+                    <form class="book-form" id="bookingForm">
+                        <h3>Book Appointment</h3>
+                        <div class="f-row">
+                            <div class="f-group"><label for="bName">Full Name</label><input type="text" id="bName" placeholder="Your name" required></div>
+                            <div class="f-group"><label for="bPhone">Phone</label><input type="tel" id="bPhone" placeholder="+91 XXXXX XXXXX" required></div>
+                        </div>
+                        <div class="f-row">
+                            <div class="f-group"><label for="bService">Service</label>
+                                <select id="bService" required><option value="">Select service</option><option>Hair Styling & Cuts</option><option>Beard Grooming</option><option>Facial & Skin Care</option><option>Hair Coloring</option><option>Hair Spa & Treatment</option><option>Bridal & Party Makeup</option><option>Grooming Package</option></select>
+                            </div>
+                            <div class="f-group"><label for="bStylist">Stylist</label>
+                                <select id="bStylist"><option value="">Any available</option><option>Rahul Sharma</option><option>Priya Reddy</option><option>Mohammed Hussain</option><option>Sneha Nair</option></select>
+                            </div>
+                        </div>
+                        <div class="f-row">
+                            <div class="f-group"><label for="bDate">Date</label><input type="date" id="bDate" required></div>
+                            <div class="f-group"><label for="bTime">Time</label>
+                                <select id="bTime" required><option value="">Select time</option><option>10:00 AM</option><option>10:30 AM</option><option>11:00 AM</option><option>11:30 AM</option><option>12:00 PM</option><option>12:30 PM</option><option>1:00 PM</option><option>1:30 PM</option><option>2:00 PM</option><option>2:30 PM</option><option>3:00 PM</option><option>3:30 PM</option><option>4:00 PM</option><option>4:30 PM</option><option>5:00 PM</option><option>5:30 PM</option><option>6:00 PM</option><option>6:30 PM</option><option>7:00 PM</option><option>7:30 PM</option><option>8:00 PM</option><option>8:30 PM</option></select>
+                            </div>
+                        </div>
+                        <div class="f-group"><label for="bMsg">Special Requests</label><textarea id="bMsg" rows="3" placeholder="Any notes..."></textarea></div>
+                        <button type="submit" class="btn btn-primary btn-full" id="bookBtn"><span>Confirm Booking</span><i data-lucide="calendar-check"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-map anim-left">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.7!2d78.4!3d17.43!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTfCsDI1JzQ4LjAiTiA3OMKwMjQnMDAuMCJF!5e0!3m2!1sen!2sin!4v1610000000000!5m2!1sen!2sin" width="100%" height="100%" style="border:0;border-radius:16px" allowfullscreen loading="lazy" title="Location" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <div class="contact-info">
+                    <div class="sec-label anim-up"><span class="label-line"></span><span class="label-txt">Get in Touch</span></div>
+                    <h2 class="sec-title anim-up" style="--d:.1s">Find <em>Us</em></h2>
+                    <div class="ci-list anim-up" style="--d:.2s">
+                        <div class="ci"><div class="ci-icon"><i data-lucide="map-pin"></i></div><div><h4>Address</h4><p>Road No. 36, Jubilee Hills,<br>Hyderabad, Telangana 500033</p></div></div>
+                        <div class="ci"><div class="ci-icon"><i data-lucide="phone"></i></div><div><h4>Phone</h4><p>+91 98765 43210<br>+91 91234 56789</p></div></div>
+                        <div class="ci"><div class="ci-icon"><i data-lucide="mail"></i></div><div><h4>Email</h4><p>info@operassaloon.com<br>bookings@operassaloon.com</p></div></div>
+                        <div class="ci"><div class="ci-icon"><i data-lucide="clock"></i></div><div><h4>Hours</h4><p>Monday - Sunday<br>10:00 AM - 9:00 PM</p></div></div>
+                    </div>
+                    <div class="socials anim-up" style="--d:.3s">
+                        <a href="#" class="soc" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                        <a href="#" class="soc" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                        <a href="#" class="soc" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+                        <a href="#" class="soc" aria-label="YouTube"><i data-lucide="youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="ft-grid">
+                <div class="ft-brand">
+                    <a href="#home" class="nav-logo"><span class="logo-icon">◆</span><div class="logo-group"><span class="logo-text">Opera's</span><span class="logo-sub">SALOON</span></div></a>
+                    <p>Hyderabad's premier luxury salon & grooming studio. Every visit is an experience in elegance.</p>
+                    <div class="socials"><a href="#" class="soc" aria-label="Instagram"><i data-lucide="instagram"></i></a><a href="#" class="soc" aria-label="Facebook"><i data-lucide="facebook"></i></a><a href="#" class="soc" aria-label="Twitter"><i data-lucide="twitter"></i></a><a href="#" class="soc" aria-label="YouTube"><i data-lucide="youtube"></i></a></div>
+                </div>
+                <div class="ft-links"><h4>Quick Links</h4><ul><li><a href="#home">Home</a></li><li><a href="#about">About Us</a></li><li><a href="#services">Services</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#booking">Book Now</a></li></ul></div>
+                <div class="ft-links"><h4>Services</h4><ul><li><a href="#services">Hair Styling & Cuts</a></li><li><a href="#services">Beard Grooming</a></li><li><a href="#services">Facial & Skin Care</a></li><li><a href="#services">Hair Coloring</a></li><li><a href="#services">Hair Spa</a></li><li><a href="#services">Bridal Makeup</a></li></ul></div>
+                <div class="ft-contact"><h4>Contact</h4><p><i data-lucide="map-pin"></i>Road No. 36, Jubilee Hills, Hyderabad</p><p><i data-lucide="phone"></i>+91 98765 43210</p><p><i data-lucide="mail"></i>info@operassaloon.com</p><p><i data-lucide="clock"></i>Mon-Sun: 10 AM - 9 PM</p></div>
+            </div>
+            <div class="ft-bottom">
+                <p>&copy; 2024 Opera's Saloon. All rights reserved. Crafted with ♥ in Hyderabad.</p>
+                <div class="ft-bot-links"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="btt" id="backToTop" aria-label="Back to top"><i data-lucide="chevron-up"></i></button>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/919876543210" class="wa-float" target="_blank" aria-label="Chat on WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    <!-- Bottom Mobile App Bar Navigation -->
+    <div class="bottom-nav" id="bottomNav">
+        <a href="#home" class="bottom-nav-item active" data-section="home">
+            <i data-lucide="home"></i>
+            <span>Home</span>
+        </a>
+        <a href="#services" class="bottom-nav-item" data-section="services">
+            <i data-lucide="scissors"></i>
+            <span>Services</span>
+        </a>
+        <a href="#pricing" class="bottom-nav-item" data-section="pricing">
+            <i data-lucide="tag"></i>
+            <span>Pricing</span>
+        </a>
+        <a href="#booking" class="bottom-nav-item" data-section="booking">
+            <i data-lucide="calendar"></i>
+            <span>Book</span>
+        </a>
+        <a href="#contact" class="bottom-nav-item" data-section="contact">
+            <i data-lucide="map-pin"></i>
+            <span>Map</span>
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
