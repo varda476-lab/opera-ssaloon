@@ -187,7 +187,7 @@ ul{list-style:none}
 .hero-particle.cyan{background:var(--cyan);box-shadow:0 0 8px var(--cyan)}
 @keyframes pFloat{0%{opacity:0;transform:translateY(0) scale(0)}15%{opacity:.7}85%{opacity:.15}100%{opacity:0;transform:translateY(-280px) scale(1.3)}}
 
-.hero-content{position:relative;z-index:2;text-align:center;max-width:940px;padding:0 var(--pad)}
+.hero-content{position:relative;z-index:2;text-align:center;max-width:940px;padding:0 var(--pad) 96px var(--pad)}
 .hero-badge{display:inline-flex;align-items:center;gap:10px;padding:10px 22px;background:var(--glass);border:1px solid var(--glass-b);border-radius:var(--r-full);backdrop-filter:blur(16px);margin-bottom:36px}
 .badge-dot{width:8px;height:8px;border-radius:50%;background:var(--wine-neon);box-shadow:0 0 10px var(--wine-neon);animation:dotPulse 2s ease-in-out infinite}
 @keyframes dotPulse{0%,100%{opacity:.5;box-shadow:0 0 6px var(--wine-neon)}50%{opacity:1;box-shadow:0 0 16px var(--wine-neon)}}
@@ -602,6 +602,9 @@ section::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;bac
   }
   .stat-num {
     font-size: 2.2rem !important;
+  }
+  .hero-scroll {
+    display: none !important;
   }
 
   /* Gallery tap/overlay visibility on mobile */
