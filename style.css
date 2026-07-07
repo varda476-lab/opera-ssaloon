@@ -190,7 +190,7 @@ ul{list-style:none}
 .mobile-menu-footer{color:var(--t3);font-size:.85rem;line-height:2}
 
 /* ━━━ HERO ━━━ */
-.hero{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;overflow:hidden;padding-top:100px}
 .hero-bg{position:absolute;inset:0;z-index:0}
 .hero-bg-img{width:100%;height:100%;object-fit:cover;transform:scale(1.1);animation:heroZoom 25s ease-in-out infinite alternate;filter:saturate(.6) brightness(.7)}
 @keyframes heroZoom{0%{transform:scale(1.1)}100%{transform:scale(1.2) rotate(.3deg)}}
