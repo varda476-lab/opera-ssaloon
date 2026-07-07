@@ -129,8 +129,9 @@ ul{list-style:none}
 @keyframes ctaPulse{0%{box-shadow:0 0 0 0 rgba(255,51,102,.45)}100%{box-shadow:0 0 0 14px rgba(255,51,102,0)}}
 .nav-cta:hover{transform:translateY(-2px);box-shadow:var(--sh-neon)}
 
-.nav-toggle{display:none;flex-direction:column;gap:6px;padding:5px;z-index:1002}
+.nav-toggle{display:none;flex-direction:column;gap:6px;padding:5px;z-index:1002;transition:opacity 0.3s var(--ease)}
 .nav-toggle span{width:26px;height:2px;background:var(--wine-neon);border-radius:2px;transition:all .4s var(--ease);transform-origin:center}
+.nav-toggle.active{opacity:0;pointer-events:none}
 .nav-toggle.active span:nth-child(1){transform:rotate(45deg) translate(5.5px,5.5px)}
 .nav-toggle.active span:nth-child(2){opacity:0;transform:scaleX(0)}
 .nav-toggle.active span:nth-child(3){transform:rotate(-45deg) translate(5.5px,-5.5px)}
@@ -155,6 +156,23 @@ ul{list-style:none}
   transition: all 0.5s var(--ease);
 }
 .mobile-menu.active{opacity:1;visibility:visible}
+.mobile-menu-close {
+  position: fixed !important;
+  top: 20px;
+  right: 20px;
+  font-size: 2.8rem;
+  color: var(--wine-neon);
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 1003;
+  line-height: 1;
+  transition: color 0.3s;
+}
+.mobile-menu-close:hover {
+  color: #fff;
+  filter: drop-shadow(0 0 8px var(--wine-neon));
+}
 .mobile-menu-content{text-align:center;width:100%;max-width:400px;margin:auto 0}
 .mobile-nav-links{display:flex;flex-direction:column;gap:26px;margin-bottom:40px}
 .mobile-nav-link{font-family:var(--f-head);font-size:2rem;font-weight:500;color:var(--t2);transition:all .4s var(--ease);transform:translateY(30px);opacity:0}
@@ -648,23 +666,7 @@ section::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;bac
     justify-content: space-between !important; /* Space between logo and toggle */
   }
 
-  .mobile-menu-close {
-    position: fixed !important;
-    top: 20px;
-    right: 20px;
-    font-size: 2.8rem;
-    color: var(--wine-neon);
-    background: none;
-    border: none;
-    cursor: pointer;
-    z-index: 1003;
-    line-height: 1;
-    transition: color 0.3s;
-  }
-  .mobile-menu-close:hover {
-    color: #fff;
-    filter: drop-shadow(0 0 8px var(--wine-neon));
-  }
+  /* Mobile menu close styled globally */
 
   /* Mobile Bottom App Navigation Bar */
   .bottom-nav {
